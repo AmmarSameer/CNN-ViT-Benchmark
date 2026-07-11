@@ -2,7 +2,7 @@
 # train_models.py — Model Training with Full Academic Rigor
 # Project: Benchmarking CNN vs Vision Transformer on Consumer-Grade Hardware
 # Dataset: Skin Cancer ISIC 2019 & 2020 (Malignant or Benign)
-# Author : [Your Name]
+# Author : [Ammar Sameer Anaz]
 # =============================================================================
 
 import os
