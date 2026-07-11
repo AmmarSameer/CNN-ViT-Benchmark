@@ -9,11 +9,7 @@
 #   3. McNemar Test — Accuracy/decisions comparison between models
 #   4. Fix: AUC-ROC key whitespace bug from 5-benchmark_final.py
 #   5. Fix: Save per-image probabilities CSV for full reproducibility
-#
-# References:
-#   - DeLong ER et al., Biometrics, 1988
-#   - McNemar Q, Psychometrika, 1947
-#   - Efron B & Tibshirani RJ, "An Introduction to the Bootstrap", 1993
+# Author : [Ammar Sameer Anaz]
 # =============================================================================
 
 import os
